@@ -13,7 +13,7 @@ function mostrarProdutos(produtos) {
 }
 
 function buscarProdutos() {
-  fetch('API/produtos.js')
+  fetch('/api/produtos')
     .then(function (resposta) {
       return resposta.json();
     })
