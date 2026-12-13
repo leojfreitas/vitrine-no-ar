@@ -3,6 +3,7 @@ const aviso = document.querySelector('#aviso');
 
 function mostrarProdutos(produtos) {
   aviso.textContent = '';
+  lista.innerHTML = '';
   produtos.forEach(function (produto) {
     lista.innerHTML += '<div class="cartao">' +
       '<img src="' + produto.image + '" alt="">' +
