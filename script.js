@@ -20,4 +20,4 @@ function buscarProdutos() {
     .then(mostrarProdutos);
 }
 
-buscarProdutos();
+document.querySelector('#btn').addEventListener('click', buscarProdutos);
